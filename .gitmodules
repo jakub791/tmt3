@@ -1,0 +1,12 @@
+[submodule "tmt/engine"]
+	path = tmt/engine
+	url = https://github.com/TheModdingTree/tmt-engine-dist.git
+	branch = stable
+[submodule "tmt/runtime"]
+	path = tmt/runtime
+	url = https://github.com/TheModdingTree/tmt-runtime-dist.git
+	branch = main
+[submodule "tmt/updater"]
+	path = tmt/updater
+	url = https://github.com/TheModdingTree/tmt-updater.git
+	branch = main

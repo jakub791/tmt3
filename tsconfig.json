@@ -1,0 +1,23 @@
+{
+    "compilerOptions": {
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "moduleDetection": "force",
+        "lib": ["ES2022", "DOM", "DOM.Iterable"],
+        "types": [],
+
+        "allowJs": true,
+        "checkJs": true,
+        "strict": true,
+        "noEmit": true,
+
+        "noImplicitAny": false,
+        "useUnknownInCatchVariables": false,
+
+        "paths": {
+            "tmt": ["./tmt/engine/dist/tmt.d.ts"],
+        }
+    },
+    "include": ["**/*.js"],
+    "exclude": ["node_modules", "tmt", "scripts"]
+}
